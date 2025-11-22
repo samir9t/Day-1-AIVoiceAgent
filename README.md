@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI Voice Agents Challenge - Starter Repository
 
 Welcome to the **AI Voice Agents Challenge** by [murf.ai](https://murf.ai)!
@@ -212,3 +213,7 @@ Good luck with the challenge!
 ---
 
 Built for the AI Voice Agents Challenge by murf.ai
+=======
+# Day-1-AIVoiceAgent
+Day 1: Built an AI Voice Agent using LiveKit for real-time streaming and Murf Falcon TTS for fast, natural voice. Frontend in Next.js. Tested locally at http://localhost:3000  with interactive conversation capabilities.
+>>>>>>> 811fc383b38ab1e94a6d322e6193a3747b95bbca
